@@ -24,10 +24,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <main className="max-w-7xl mx-auto w-full px-4 md:px-6 lg:px-8">
-        <ConvexClientProvider>{children}</ConvexClientProvider>
-      </main>
-       
+      <body className="min-h-full flex flex-col">
+        <main className="max-w-7xl mx-auto w-full px-4 md:px-6 lg:px-8">
+          <ConvexClientProvider>{children}</ConvexClientProvider>
+        </main>
+      </body>
     </html>
   );
 }
