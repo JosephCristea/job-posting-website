@@ -1,7 +1,5 @@
 import Link from "next/link";
 import { buttonVariants } from "../ui/button"
-import { Button } from "@base-ui/react";
-
 
 export function Navbar() {
   return (
